@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Insert title here</title>
+		<link rel="stylesheet" href="signup.css">
+		<script src="login.js" defer></script>
+	</head>
+	<body>
+		<div id="content">
+			   <div class="signin">
+                <h2>Welcome back!</h2>
+                <h2>Login</h2>
+                <form id="formlogin">
+                <label for="email">Email</label><br>
+                <input id="email" type="email" placeholder="Enter your Email" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" title="Please enter a valid email address"><br>
+                <label for="pass">Password</label><br>
+                <input id="pass" type="password" placeholder="Enter your password" required minlength="8"><br>
+                <button type="submit">Login</button>
+                </form>
+                <center><p>Don't have an account? <a class="sign" href="http://localhost:8080/Testing/signup.html" style="color: #ADE8F4;"><b>Sign up</b></a></p></center>
+            </div>
+		</div>
+	</body>
+</html>
